@@ -45,7 +45,7 @@ keywords:
 og_image: /assets/images/og-default.jpg
 # 검색엔진 소유 확인 코드 (Google Search Console / 네이버 서치어드바이저에서 발급받아 입력)
 verification:
-  google: ""
+  google: "xe8b-k_wHMRv-Snwr8GO28TY0xaFDXXeOcM7CCApMAE"
   naver: ""
 url: "https://iilab.handong.edu"
 baseurl: ""
